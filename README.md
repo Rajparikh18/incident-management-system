@@ -260,19 +260,19 @@ npm audit
 The screenshots below were captured from the running frontend using synthetic records in a disposable in-memory replica set. They do not contain production data. Captures are full-page browser screenshots at the available mobile viewport.
 ### Login
 
-![Login Page].(docs/screenshots/dashboard.png)
+![Login Page](docs/screenshots/login.png)
 
 ### Dashboard
 
 ![Incident dashboard with live aggregate metrics and service/status breakdowns](docs/screenshots/dashboard.png)
 
-### Incident detail and activity history
+### Incident Detail and Activity History
 
 ![Incident detail with response controls, service ownership, and chronological audit history](docs/screenshots/incident.png)
 
 ### Report Incident
 
-![ Report Incident Page].(docs/screenshots/report_incident.png)
+![Report Incident Page](docs/screenshots/report_incident.png)
 ## Known Limitations
 
 - Production deployment, hosting, TLS, backups, and monitoring are not configured by this repository.
